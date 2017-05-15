@@ -9,5 +9,10 @@ Welcome to the tutorialjs wiki!
                 text: 'Tutorialtext for this step'
             }
         ],
-        debug: true
+        debug: true,
+        buttons: {
+            close: 'Close',
+            next: 'Next',
+            previous: 'Back'
+        }
     })
