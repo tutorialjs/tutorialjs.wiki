@@ -3,7 +3,11 @@ Welcome to the tutorialjs wiki!
 # How to initialize tutorial.js
 
     new Tutorial({
-        selector: 'tut-action',
-        selectorList: [],
-        debug: false
+        steps: [
+            {
+                highlight: '#div',
+                text: 'Tutorialtext for this step'
+            }
+        ],
+        debug: true
     })
